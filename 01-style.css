@@ -1,0 +1,81 @@
+ *{
+    margin: 0;
+ }
+ .top-bar{
+        background: #f8f9fa;
+        padding: 5px 0;
+        font-size: 14px;
+      }
+      .logo-hover a:hover{
+       background-color: orangered;
+       border-radius: 50%;
+      }
+      .nav-item a:hover{
+        color: orangered;
+      }
+      .N button:hover{
+        background-color: orangered;
+      }
+      .card-title{
+        background-color: rgb(249, 158, 139);
+        width: 90px;
+        padding: 2px;
+        margin: 3px;
+        font-size: small;
+      }
+      .I{
+        text-align:right;
+        color: orangered;
+      }
+      .text-body-secondary button{
+        padding: 5px;
+        background-color: darkslategray;
+        color: white;
+        border-radius: 10px;
+      }
+      .text-body-secondary button:hover{
+        background-color: orangered;
+        color: black;
+      }
+      form{
+        background-color: white;
+        color: black;
+        width: 400px;
+        padding: 10px;
+        margin: 10px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px;
+      }
+      input{
+        background-color: ;
+         margin: 5px;
+         padding: 5px;
+         border: none;
+         font-size: 15px;
+         border-radius: 5px;
+      }
+      .btn{
+        background-color: black;
+        color: whitesmoke;
+      }
+      .btn:hover{
+        background-color: orangered;
+        color: black;
+      }
+      .Card{
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 10px;
+      }
+      .Card:hover{
+        background-color: orangered;
+        color: black;
+      }
+      .footerL{
+        text-align: center;
+        background-color: black;
+        color: whitesmoke;
+        margin: 10px;
+        padding: 10px;
+      }
+      
